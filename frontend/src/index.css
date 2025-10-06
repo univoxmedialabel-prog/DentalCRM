@@ -1,0 +1,41 @@
+/* Tailwind CSS-ի հիմնական դիրեկտիվները։
+  Սրանք պետք է միշտ լինեն ֆայլի սկզբում։
+*/
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+  Այստեղ մենք ստեղծում ենք մեր սեփական, վերաօգտագործվող կլասները՝
+  օգտագործելով Tailwind-ի պատրաստի կտորները։
+*/
+@layer components {
+  .input-field {
+    @apply shadow-sm appearance-none border rounded-lg w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:ring-2 focus:ring-blue-500 transition-shadow;
+  }
+
+  .button-primary {
+    @apply bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded-lg focus:outline-none focus:shadow-outline w-full transition-colors duration-300;
+  }
+
+  .tab-button {
+    @apply w-full py-2 text-center text-gray-500 font-semibold hover:bg-gray-100 rounded-t-lg transition-colors;
+  }
+
+  .tab-active {
+    @apply text-blue-600 border-b-2 border-blue-600;
+  }
+  
+  .message {
+    @apply mb-4 text-center text-sm font-bold p-3 rounded-md;
+  }
+
+  .message-success {
+    @apply bg-green-100 text-green-700;
+  }
+
+  .message-error {
+     @apply bg-red-100 text-red-700;
+  }
+}
+
